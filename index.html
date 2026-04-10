@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercícios Classes</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Exercícios de Classes</h1>
+
+      <!-- EX 6 -->
+      <section class="bloco">
+        <h2>Orquestra de Instrumentos</h2>
+        <div class="cards" id="instrumentos"></div>
+        <p class="resultado" id="somInstrumento"></p>
+      </section>
+
+      <!-- EX 7 -->
+      <section class="bloco">
+        <h2>Geometria Pro</h2>
+        <div class="cards">
+          <div class="card" onclick="mostrarCirculo()">
+            <img src="/circulo.png" class="img-card" alt="círculo" />
+            <p>círculo</p>
+          </div>
+
+          <div class="card" onclick="mostrarQuadrado()">
+            <img src="/quadrado.png" class="img-card" alt="quadrado" />
+            <p>quadrado</p>
+          </div>
+        </div>
+        <p class="resultado" id="resultadoForma"></p>
+      </section>
+
+      <!-- EX 8 -->
+      <section class="bloco">
+        <h2>Red Social</h2>
+        <div class="cards">
+          <div class="card" onclick="mostrarFoto()">
+            <img src="/tj.jpg" class="img-card" alt="foto" />
+            <p>foto</p>
+          </div>
+
+          <div class="card" onclick="mostrarVideo()">
+            <video class="img-card" controls>
+              <source src="/video.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+        <p class="resultado" id="resultadoPublicacion"></p>
+      </section>
+
+      <!-- EX 9 -->
+      <section class="bloco">
+        <h2>Zoológico</h2>
+        <div class="cards">
+          <div class="card" onclick="mostrarLeon()">
+            <img src="/leao.png" class="img-card" alt="leão" />
+            <p>leão</p>
+          </div>
+
+          <div class="card" onclick="mostrarVaca()">
+            <img src="/vaca.png" class="img-card" alt="vaca" />
+            <p>vaca</p>
+          </div>
+        </div>
+        <p class="resultado" id="resultadoAnimal"></p>
+      </section>
+
+      <!-- EX 10 -->
+      <section class="bloco">
+        <h2>Notificações</h2>
+        <div class="cards">
+          <div class="card" onclick="mostrarEmail()">
+            <img src="/email.png" class="img-card" alt="email" />
+            <p>email</p>
+          </div>
+
+          <div class="card" onclick="mostrarSMS()">
+            <img src="/sms.png" class="img-card" alt="sms" />
+            <p>sms</p>
+          </div>
+        </div>
+        <p class="resultado" id="resultadoNotificador"></p>
+      </section>
+
+      <!-- EX 10 -->
+      <section class="bloco">
+        <h2>Duelo de Naves</h2>
+
+        <div class="cards">
+          <div class="card" onclick="iniciarCombate()">
+            <img src="/guerra.jpg" class="img-card" alt="nave" />
+            <p>combate</p>
+          </div>
+        </div>
+
+        <p class="resultado" id="resultadoCombate"></p>
+      </section>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
